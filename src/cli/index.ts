@@ -15,6 +15,7 @@ import { registerScanCommand } from './scan.js';
 import { registerMemoryCommand } from './memory.js';
 import { registerServeCommand } from './serve.js';
 import { registerStatusCommand } from './status.js';
+import { registerLinkCommand } from './link.js';
 
 export function createCli(): Command {
   const program = new Command();
@@ -30,6 +31,7 @@ export function createCli(): Command {
   registerMemoryCommand(program);
   registerServeCommand(program);
   registerStatusCommand(program);
+  registerLinkCommand(program);
 
   return program;
 }

@@ -34,11 +34,24 @@ npx engram scan
 # Check what was indexed
 npx engram status
 
-# Start the MCP server
+# Auto-configure your AI text editor
+npx engram link
+
+# Start the MCP server manually (if not linked)
 npx engram serve
 ```
 
 ## MCP Configuration
+
+The easiest way to configure Engram is to use the interactive auto-linker:
+
+```bash
+npx engram link
+```
+
+This will automatically find your `mcp.json` file (for Claude Desktop, Windsurf, Cline, etc.) and inject the correct configuration. 
+
+If you prefer to configure it manually, here are the configurations for popular tools:
 
 ### Claude Code / Claude.ai
 
@@ -90,6 +103,7 @@ engram memory list [--category]     # List project memory entries
 engram memory add <cat> <key> <val> # Add a memory entry
 engram memory sync                  # Sync CLAUDE.md ↔ database
 engram status                       # Show index statistics
+engram link                         # Auto-configure MCP in your AI editor
 engram serve                        # Start MCP server
 ```
 

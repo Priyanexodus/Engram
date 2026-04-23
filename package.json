@@ -48,6 +48,7 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
+    "@inquirer/prompts": "^8.4.2",
     "@modelcontextprotocol/sdk": "^1.12.0",
     "better-sqlite3": "^12.9.0",
     "chalk": "^5.4.0",
