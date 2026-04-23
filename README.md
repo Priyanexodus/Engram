@@ -56,6 +56,22 @@ Add to your MCP settings:
 }
 ```
 
+### Antigravity / Gemini
+
+Add this to your Antigravity MCP configuration (e.g., `mcp.json` or within extension settings):
+
+```json
+{
+  "mcpServers": {
+    "engram": {
+      "command": "node",
+      "args": ["node_modules/engram/dist/bin/engram.js", "serve"],
+      "cwd": "/path/to/your/project"
+    }
+  }
+}
+```
+
 ### Available MCP Tools
 
 | Tool | Description |
